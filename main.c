@@ -37,6 +37,7 @@ int main() {
         exit(0);
     }
 
+
     // elfo B:
     pidB = fork();
 
